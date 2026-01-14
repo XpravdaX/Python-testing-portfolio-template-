@@ -1,0 +1,30 @@
+# Основные зависимости
+pytest==7.4.0
+pytest-html==4.0.2
+pytest-xdist==3.3.1
+pytest-cov==4.1.0
+pytest-html==3.2.0
+
+# Веб-автоматизация
+selenium==4.12.0
+webdriver-manager==4.0.1
+playwright==1.36.0
+
+# API тестирование
+requests==2.31.0
+responses==0.23.1
+
+# Тестирование производительности
+locust==2.15.1
+
+# Работа с данными
+pandas==2.0.3
+openpyxl==3.1.2
+
+# Конфигурация
+pyyaml==6.0
+python-dotenv==1.0.0
+
+# Дополнительные утилиты
+allure-pytest==2.12.0
+faker==19.6.2
